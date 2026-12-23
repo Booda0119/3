@@ -1,0 +1,632 @@
+<!doctype html>
+<html class="landing" lang="en" manifest="Cache.manifest">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
+<title>AJZA ALHASB 0558028009</title>
+<style>
+/* 1. LOCK VIEWPORT ROOT AND OPTIMIZE BACKGROUND FOR LOW RAM */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: #252526 url('image.webp') no-repeat center center;
+    background-size: 100% 100%;
+    overflow: hidden;
+    color: #ffffff;
+    font: 15px/1.45 "Segoe UI", system-ui, sans-serif;
+}
+
+/* 2. EXACT HEADER POSITION MATCHING OLD HOST */
+.brand-row {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 15px;
+}
+.brand-row img {
+    width: 160px;
+    height: 48px;
+    object-fit: contain;
+}
+.brand-row b {
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* 3. FIXED CONTACT BOX WITH ARABIC STORE NAME ABOVE NUMBER */
+.contact-box {
+    position: fixed;
+    bottom: 45px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    z-index: 10;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-align-items: center;
+    align-items: center;
+    gap: 4px;
+}
+.store-ar {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+.contact-number {
+    font-size: 20px;
+    font-weight: 800;
+    color: #7fd0a0;
+    letter-spacing: 0.5px;
+    padding: 4px 16px;
+}
+
+/* 4. CENTERED CONTENT AREA (EXACT DIMENSIONS) */
+.shell {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-align-items: center;
+    align-items: center;
+    height: calc(100vh - 260px);
+    max-height: calc(100vh - 260px);
+    box-sizing: border-box;
+    padding-bottom: 40px;
+    overflow: hidden;
+}
+.panel {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-align-items: center;
+    align-items: center;
+    width: 100%;
+}
+.pick {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-align-items: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* EXACT CIRCLE DESIGN FROM OLD HOST */
+.count {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 3px dashed #3bd8ff;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-align-items: center;
+    align-items: center;
+    box-shadow: inset 0 0 15px rgba(0, 191, 255, 0.1), 0 0 10px #00bfff;
+    z-index: 2;
+    outline: none;
+}
+.count:hover, .count:focus-within {
+    box-shadow: inset 0 0 20px rgba(0, 216, 255, 0.2), 0 0 14px #00d8ff;
+    border-color: #00d8ff;
+}
+
+/* STYLING FOR THE BUTTON INSIDE THE CIRCLE */
+.btn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 35px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    outline: none;
+}
+.btn:disabled {
+    color: #7c8798;
+    cursor: default;
+}
+
+/* MARGINS FOR THE BELOW ELEMENTS */
+.lede {
+    margin: 15px 0 5px 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #f6f6fa;
+    text-align: center;
+}
+.opt {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-align-items: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 800;
+    color: #fffffd;
+    text-align: center;
+}
+</style>
+<style>
+/* ================= بطاقة التفعيل المتوافقة مع ملفات المشروع ================= */
+#card {
+    display: none;
+    width: 92%;
+    max-width: 540px;
+    height: 330px;
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(59, 216, 255, 0.35);
+    border-radius: 20px;
+    padding: 18px 26px 22px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.85), 0 0 25px rgba(0, 191, 255, 0.2);
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+#card-top {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    -webkit-flex-shrink: 0;
+    flex-shrink: 0;
+}
+
+.brand-left { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; gap: 10px; }
+.brand-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #3bd8ff;
+    box-shadow: 0 0 12px #3bd8ff;
+    -webkit-animation: pulse 2s infinite ease-in-out;
+    animation: pulse 2s infinite ease-in-out;
+}
+.stage {
+    -webkit-flex: 1;
+    flex: 1;
+    position: relative;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 12px 0 0;
+    width: 100%;
+    min-height: 0;
+}
+#wrap {
+    width: 100%;
+    height: 100%;
+    -webkit-flex: 1;
+    flex: 1;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    min-height: 0;
+}
+#state {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #3bd8ff;
+    margin-bottom: 8px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    min-height: 18px;
+    -webkit-flex-shrink: 0;
+    flex-shrink: 0;
+}
+#out {
+    display: block;
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    background: rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 12px 14px;
+    -webkit-flex: 1;
+    flex: 1;
+    overflow-y: auto;
+    color: #cbd5e1;
+    margin: 0;
+    text-align: left;
+}
+.spinner-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 54px;
+    height: 54px;
+    margin: -27px 0 0 -27px;
+    z-index: 10;
+    pointer-events: none;
+}
+.spinner {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    border: 4px solid rgba(59, 216, 255, 0.2);
+    border-top-color: #3bd8ff;
+    border-right-color: #0070d1;
+    box-shadow: 0 0 24px rgba(59, 216, 255, 0.35);
+    -webkit-animation: spin 0.9s linear infinite;
+    animation: spin 0.9s linear infinite;
+}
+#msg {
+    display: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    padding: 18px 24px;
+    border-radius: 14px;
+    width: 100%;
+}
+#success {
+    display: none;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    gap: 14px;
+    text-align: center;
+    height: 100%;
+}
+#success-check {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: -webkit-linear-gradient(315deg, #10b981 0%, #059669 100%);
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    box-shadow: 0 0 28px rgba(16, 185, 129, 0.45);
+    display: -webkit-flex;
+    display: flex;
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+    animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+}
+#success-check svg {
+    width: 34px;
+    height: 34px;
+    stroke: #ffffff;
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+#success-label {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #10b981;
+    text-shadow: 0 0 16px rgba(16, 185, 129, 0.35);
+}
+body.done .spinner-box, body.fail .spinner-box, body.done #wrap, body.fail #wrap { display: none !important; }
+body.done .brand-dot { background: #10b981; box-shadow: 0 0 12px #10b981; }
+body.fail .brand-dot { background: #ef4444; box-shadow: 0 0 12px #ef4444; }
+body.done #success { display: -webkit-flex !important; display: flex !important; }
+body.fail #msg { display: block !important; }
+.ok { color: #10b981; }
+.bad { color: #ef4444; }
+.warn { color: #f59e0b; }
+@-webkit-keyframes spin { to { -webkit-transform: rotate(360deg); transform: rotate(360deg); } }
+@keyframes spin { to { -webkit-transform: rotate(360deg); transform: rotate(360deg); } }
+@-webkit-keyframes popIn { 0% { -webkit-transform: scale(0); transform: scale(0); opacity: 0; } 100% { -webkit-transform: scale(1); transform: scale(1); opacity: 1; } }
+@keyframes popIn { 0% { -webkit-transform: scale(0); transform: scale(0); opacity: 0; } 100% { -webkit-transform: scale(1); transform: scale(1); opacity: 1; } }
+@-webkit-keyframes pulse { 0%, 100% { opacity: 1; -webkit-transform: scale(1); transform: scale(1); } 50% { opacity: 0.45; -webkit-transform: scale(0.85); transform: scale(0.85); } }
+@keyframes pulse { 0%, 100% { opacity: 1; -webkit-transform: scale(1); transform: scale(1); } 50% { opacity: 0.45; -webkit-transform: scale(0.85); transform: scale(0.85); } }
+</style>
+</head>
+<body>
+
+<div class="brand-row">
+    <img src="logo_raw.png" alt="AJZA ALHASB">
+</div>
+<div class="brand-row">
+    <b>AJZA ALHASB</b>
+</div>
+
+<div class="shell">
+    <main class="panel" id="landing-panel">
+        <div class="pick" id="pick">
+            <div class="count" id="count" onclick="startProjectHost()">
+                <button class="btn" id="start-btn" type="button">start<br>بدء</button>
+            </div>
+            <p class="lede" id="status-lede">PS4 kernel exploit &middot; firmware 14.04</p>
+            <label class="opt"></label>
+        </div>
+    </main>
+
+    <div id="card">
+        <div id="card-top">
+            <div class="brand-left">
+                <span class="brand-dot"></span>
+                <span>PS4 WebKit &amp; Kernel Exploit Host</span>
+            </div>
+            <span style="color:#3bd8ff;">14.04</span>
+        </div>
+
+        <div class="stage">
+            <div class="spinner-box">
+                <div class="spinner"></div>
+            </div>
+
+            <div id="wrap">
+                <span id="state">Initializing... / جاري التهيئة</span>
+                <pre id="out"></pre>
+            </div>
+
+            <div id="msg">Restart your console / أعد تشغيل الجهاز</div>
+
+            <div id="success">
+                <div id="success-check">
+                    <svg viewBox="0 0 24 24">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </div>
+                <div id="success-label">Jailbreak Successful<br>تم التفعيل بنجاح</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="contact-box">
+    <div class="store-ar">أجزاء الحاسب</div>
+    <div class="contact-number">0558028009</div>
+</div>
+<script>
+var started = false;
+
+function startProjectHost() {
+    var btn = document.getElementById('start-btn');
+    if (started || (btn && btn.disabled)) return;
+    started = true;
+
+    document.getElementById('landing-panel').style.display = 'none';
+    document.getElementById('card').style.display = '-webkit-flex';
+    document.getElementById('card').style.display = 'flex';
+
+    var rawQuery = location.search || location.hash.slice(1);
+    var urlParams = new URLSearchParams(rawQuery);
+    var payload = urlParams.get("payload");
+    if (payload === "goldhen") window.selectedPayload = payload;
+
+    var fwMatch = new RegExp("PlayStation\\s+4[/ ](\\d+)\\.(\\d+)").exec(navigator.userAgent);
+    if (fwMatch) {
+        var fwMinor = parseInt(fwMatch[2], 16).toString(16);
+        if (fwMinor.length < 2) fwMinor = "0" + fwMinor;
+        if (fwMatch[1] + "." + fwMinor === "14.04") {
+            var whParam = urlParams.get("webhook");
+            var whCk = urlParams.get("webhook_ck") === "1";
+            if (!whParam && location.search && location.hash) {
+                try {
+                    var hp = new URLSearchParams(location.hash.slice(1));
+                    whParam = hp.get("webhook");
+                    if (!whCk) whCk = hp.get("webhook_ck") === "1";
+                } catch (e) {}
+            }
+            var whRe = /^https:\/\/(?:(?:ptb|canary)\.)?discord(?:app)?\.com\/api\/webhooks\/\d+\/[A-Za-z0-9._-]+(?:\?thread_id=\d+)?$/;
+            if (whParam && whRe.test(whParam)) {
+                (function (whUrl) {
+                    window.__gr1404WebhookCk = whCk;
+                    window.__grSendWebhook = function (content, fileText, fileName, sync) {
+                        var text = String(content || "PS4 14.04 log").slice(0, 1950);
+                        var fd = null;
+                        try {
+                            fd = new FormData();
+                            fd.append("payload_json", JSON.stringify({ content: text }));
+                            if (fileText != null && fileText !== "") {
+                                fd.append(
+                                    "files[0]",
+                                    new Blob([String(fileText)], { type: "text/plain" }),
+                                    fileName || "ps4-1404-log.txt"
+                                );
+                            }
+                        } catch (e) { fd = null; }
+                        if (!fd) return sync ? undefined : Promise.resolve(false);
+                        if (sync) {
+                            try {
+                                var sx = new XMLHttpRequest();
+                                sx.open("POST", whUrl, false);
+                                sx.send(fd);
+                            } catch (e) {}
+                            return;
+                        }
+                        return new Promise(function (resolve) {
+                            var done = false;
+                            var finish = function (ok) {
+                                if (done) return;
+                                done = true;
+                                resolve(ok);
+                            };
+                            var timer = setTimeout(function () { finish(false); }, 5000);
+                            if (typeof fetch === "function") {
+                                try {
+                                    fetch(whUrl, { method: "POST", mode: "no-cors", body: fd })
+                                        .then(function () { clearTimeout(timer); finish(true); })
+                                        .catch(function () { clearTimeout(timer); finish(false); });
+                                    return;
+                                } catch (e) {}
+                            }
+                            try {
+                                var ax = new XMLHttpRequest();
+                                ax.open("POST", whUrl, true);
+                                ax.timeout = 5000;
+                                ax.onloadend = function () { clearTimeout(timer); finish(true); };
+                                ax.onerror = function () { clearTimeout(timer); finish(false); };
+                                ax.ontimeout = function () { clearTimeout(timer); finish(false); };
+                                ax.send(fd);
+                            } catch (e) {
+                                clearTimeout(timer);
+                                finish(false);
+                            }
+                        });
+                    };
+                })(whParam);
+            }
+
+            var origParams = new URLSearchParams(rawQuery);
+            origParams.delete("webhook");
+            origParams.delete("webhook_ck");
+            var origQs = origParams.toString();
+            var origUrl = location.pathname + (origQs ? ((location.search ? "?" : "#") + origQs) : "");
+
+            var q1404 = new URLSearchParams(rawQuery);
+            q1404.delete("webhook");
+            q1404.delete("webhook_ck");
+            if (!q1404.has("h1")) q1404.set("h1", "1");
+            if (!q1404.has("repl")) q1404.set("repl", "1");
+            if (!q1404.has("verbose")) q1404.set("verbose", "1");
+            if (!q1404.has("slots")) q1404.set("slots", "5000000");
+            if (!q1404.has("primattempts")) q1404.set("primattempts", "3");
+            if (!q1404.has("pro_dmem_manual")) q1404.set("pro_dmem_manual", "1");
+            var qs1404 = q1404.toString();
+            window.__gr1404Query = qs1404;
+            try {
+                history.replaceState(
+                    null,
+                    "",
+                    location.pathname + (location.search ? "?" : "#") + qs1404
+                );
+            } catch (err) {
+                window.__gr1404ReplaceErr = String((err && err.message) || err);
+            }
+            if (location.search.indexOf("slots=") < 0 && location.hash.indexOf("slots=") < 0) {
+                try { location.hash = qs1404; } catch (err) {}
+            }
+            window.__cleanBar = function () {
+                try { history.replaceState(null, "", origUrl); } catch (err) {}
+            };
+        }
+    }
+
+    var s1 = document.createElement("script");
+    s1.type = "module";
+    s1.src = "./js/jb.js";
+    s1.onerror = loaderError;
+    document.body.appendChild(s1);
+
+    var s2 = document.createElement("script");
+    s2.type = "module";
+    s2.src = "./rpc_worker.js";
+    s2.onerror = loaderError;
+    document.body.appendChild(s2);
+}
+
+function loaderError() {
+    document.body.className = "fail";
+    var m = "Loader files unavailable. Reconnect Wi-Fi and reload index.html to refresh the cache.";
+    document.getElementById("msg").textContent = m;
+    if (typeof window.__grSendWebhook === "function") {
+        try {
+            window.__grSendWebhook(
+                "PS4 14.04 | FAIL | loaderError (./js/jb.js failed to load)",
+                "UA: " + navigator.userAgent + "\nError: " + m,
+                "ps4-1404-loader-error.txt",
+                false
+            );
+        } catch (e) {}
+    }
+}
+
+/* نظام العمل بدون إنترنت (Offline Cache) المدمج */
+if (window.applicationCache) {
+    var appCache = window.applicationCache;
+    var statusLede = document.getElementById('status-lede');
+    var startBtn = document.getElementById('start-btn');
+
+    appCache.addEventListener('downloading', function () {
+        statusLede.innerHTML = "جاري حفظ الملفات للعمل بدون إنترنت... لا تغلق المتصفح";
+        startBtn.disabled = true;
+        startBtn.innerHTML = "WAIT<br>انتظر";
+    }, false);
+
+    appCache.addEventListener('progress', function (e) {
+        if (e.lengthComputable) {
+            var percent = Math.round((e.loaded / e.total) * 100);
+            statusLede.innerHTML = "جاري تحميل الكاش: " + percent + "%";
+        }
+    }, false);
+
+    appCache.addEventListener('cached', function () {
+        statusLede.innerHTML = "تم حفظ الكاش بنجاح! يعمل الآن بدون إنترنت";
+        startBtn.disabled = false;
+        startBtn.innerHTML = "START<br>بدء";
+    }, false);
+
+    appCache.addEventListener('updateready', function () {
+        if (appCache.status == appCache.UPDATEREADY) {
+            appCache.swapCache();
+            statusLede.innerHTML = "تم تحديث الملفات! جاري إعادة التحميل...";
+            setTimeout(function () { window.location.reload(); }, 1500);
+        }
+    }, false);
+
+    appCache.addEventListener('noupdate', function () {
+        statusLede.innerHTML = "PS4 kernel exploit &middot; firmware 14.04";
+    }, false);
+
+    appCache.addEventListener('error', function () {
+        if (!navigator.onLine) {
+            statusLede.innerHTML = "PS4 kernel exploit &middot; firmware 14.04";
+        }
+    }, false);
+}
+</script>
+</body>
+</html>

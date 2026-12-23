@@ -1,0 +1,24 @@
+CACHE MANIFEST
+# AJZA ALHASB
+# 14.04 (rev 6)
+
+CACHE:
+./
+image.webp
+index.html
+logo_raw.png
+rpc_worker.js
+js/jb.js
+js/chain_afunix.js
+js/stages/01_fire_bh.js
+js/stages/02_hen_def.js
+js/core.js
+js/mem.js
+js/int64.js
+js/ps4_offsets.js
+js/rpc_worker.js
+bin/goldhen.bin
+bin/goldhen_1404.bin
+
+NETWORK:
+*
